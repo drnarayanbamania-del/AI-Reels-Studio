@@ -1,0 +1,1 @@
+Run the local Hindi-English Shorts/Reels workflow. Analyse references, transcribe selected Raw footage, prepare an edit plan and aligned captions, show cuts for review, and require approve_plan.py before rendering. Never publish or delete originals.

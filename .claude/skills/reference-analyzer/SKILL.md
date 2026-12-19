@@ -1,0 +1,1 @@
+Run reference analyser, inspect contact sheets and metadata, then update style_sheet.md with filename/timestamp evidence. Mark uncertainty; do not guess exact fonts or sound effects from stills.

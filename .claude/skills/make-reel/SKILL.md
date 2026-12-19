@@ -1,0 +1,1 @@
+Use STUDIO.md, style_sheet.md and transcript to improve edit_plan.json and edit_plan.srt. Preserve Hindi/English speech and complete thoughts. Keep approved=false; present timeline and wait for explicit user approval.

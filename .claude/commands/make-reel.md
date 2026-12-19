@@ -1,0 +1,1 @@
+Improve edit_plan.json and edit_plan.srt using transcript and style rules. Keep approved=false and present timeline for user approval.
